@@ -1,5 +1,5 @@
 name = "six_prime_proof"
-defaultTargets = ["+ExactNineFive:olean"]
+defaultTargets = ["SixPrimeProof"]
 moreLeanArgs = ["-j1"]
 
 [[require]]
